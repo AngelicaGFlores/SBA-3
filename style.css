@@ -1,0 +1,12 @@
+body {
+    background-color: blue;
+    background-image: url(images/bg-desktop.png);
+    display: flex;
+    
+}
+
+.main-content {
+    display: flex;
+ 
+}
+
